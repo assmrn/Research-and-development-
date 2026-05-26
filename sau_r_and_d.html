@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South Asian University - Research & Development (R&D)</title>
+    <!-- Tailwind CSS for elegant layout implementation -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for authentic academic iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: Arial, Helvetica, sans-serif; background-color: #f8f9fa; }
+        .sau-top-bg { background-color: #013567; }
+        .sau-nav-bg { background-color: #004488; }
+        .sau-text-blue { color: #0055A5; }
+        .sau-border-blue { border-color: #003377; }
+        .harvard-block { border: 1px solid #ccc; background: white; }
+        
+        /* Custom scrollbar for modern academic look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #003377; }
+        ::-webkit-scrollbar-thumb:hover { background: #002255; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="w-full">
+        <!-- Top Quick Links Bar -->
+        <div class="sau-top-bg text-white text-xs py-1.5 px-4 md:px-12 flex justify-between items-center">
+            <div class="flex gap-4">
+                <a href="#" class="hover:underline font-semibold">Quick Links</a>
+                <span class="text-gray-400">|</span>
+                <a href="#" class="hover:underline font-semibold">Intranet</a>
+                <span class="text-gray-400">|</span>
+                <a href="#" class="hover:underline font-semibold">Contact</a>
+                <span class="text-gray-400">|</span>
+                <a href="#" class="hover:underline font-semibold">Tenders</a>
+            </div>
+            <div class="hidden md:flex items-center gap-4">
+                <span><i class="fas fa-phone mr-1"></i> +91 (11) 35656500</span>
+                <div class="flex gap-2">
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="hover:text-gray-300"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Logo Area -->
+        <div class="bg-white py-4 px-4 md:px-12 flex justify-between items-center max-w-[1500px] mx-auto border-b border-gray-200">
+            <div class="flex items-center gap-4">
+                <!-- Official South Asian University Logo -->
+                <img src="https://upload.wikimedia.org/wikipedia/en/4/4b/South_Asian_University_logo.png" alt="SAU Logo" class="w-14 h-14 object-contain" onerror="this.onerror=null; this.src='https://logo.clearbit.com/sau.int';">
+                <div>
+                    <h1 class="text-3xl font-normal text-[#003377] tracking-wider mb-1" style="font-family: 'Times New Roman', serif;">SAU</h1>
+                    <p class="text-[10px] uppercase text-[#003377] font-semibold leading-tight">South Asian<br>University</p>
+                </div>
+            </div>
+            <div class="text-center hidden md:block">
+                <h2 class="text-2xl font-bold text-[#003377] tracking-widest uppercase">South Asian University</h2>
+                <p class="text-sm text-[#0055A5] italic mt-1">A University Established by SAARC Nations</p>
+            </div>
+            <div class="hidden md:block">
+                <!-- Official SAARC Emblem Logo -->
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/SAARC_logo.svg/500px-SAARC_logo.svg.png" alt="SAARC Logo" class="w-16 h-16 object-contain" onerror="this.onerror=null; this.src='https://placehold.co/80x80/ffffff/d4af37?text=SAARC';">
+            </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="sau-nav-bg w-full px-4 md:px-12">
+            <div class="max-w-[1500px] mx-auto flex flex-wrap">
+                <a href="#" onclick="showDeanProfile(); return false;" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">HOME</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">ABOUT SAU</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">ADMISSIONS</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">FACULTIES & DEPARTMENTS</a>
+                <a href="#" class="bg-[#d2e2f9] text-[#003377] text-sm font-bold px-6 py-3 border-r border-[#0055a5]">RESEARCH & CENTER</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">STUDENT LIFE</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">MEDIA</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255] border-r border-[#0055a5]">PEOPLE</a>
+                <a href="#" class="text-white text-sm font-bold px-6 py-3 hover:bg-[#002255]">CAREER</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Dashboard Area (Classic 3-Column Structure) -->
+    <div id="main-dashboard" class="block">
+        <div class="max-w-[1300px] mx-auto px-4 pt-8 pb-12 bg-white mt-4 border border-gray-200 shadow-sm">
+            <div class="flex flex-col lg:flex-row gap-6">
+                
+                <!-- Left Sidebar Nav (BULLETED FORMAT MATCHING SCREENSHOT EXTREMELY CLOSELY) -->
+                <div class="lg:w-[22%]">
+                    <ul class="list-none text-[#0055A5] text-[16px] font-medium">
+                        <li class="flex items-center mb-4">
+                            <span class="text-[#0055A5] font-bold text-xl mr-2 leading-none">&bull;</span> 
+                            <a href="#" onclick="showDeanProfile(); return false;" class="hover:underline">About R&D</a>
+                        </li>
+                        
+                        <li class="mt-6 mb-3"><span class="font-bold text-black text-[17px]">Project Consultancies</span></li>
+                        
+                        <li class="flex items-start mb-3">
+                            <span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> 
+                            <a href="#" onclick="showCenterContent('Sponsored Research Projects'); return false;" class="hover:underline leading-snug">Sponsored Research Projects</a>
+                        </li>
+                        <li class="flex items-start mb-3">
+                            <span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> 
+                            <a href="#" onclick="showCenterContent('Consultancy Jobs'); return false;" class="hover:underline leading-snug">Consultancy Jobs</a>
+                        </li>
+                        <li class="flex items-start mb-3">
+                            <span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> 
+                            <a href="#" onclick="showCenterContent('Patents Obtained'); return false;" class="hover:underline leading-snug">Patents Obtained</a>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> 
+                            <a href="#" onclick="showCenterContent('SAU Account Details'); return false;" class="hover:underline leading-snug">SAU Account Details</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Center Column Area (DYNAMIC CONTENT SWITCHING FOR EVENTS, MOUS, DETAILS) -->
+                <div class="lg:w-[56%] px-2" id="center-content-area">
+                    
+                    <!-- Dynamic Top Section (Dean Profile / Standard Welcome) -->
+                    <div id="dean-profile" class="block">
+                        <div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">About R&D</h2>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-start gap-6 mb-8">
+                            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=150&h=150&q=80" alt="Dean" class="w-32 h-32 object-cover border border-gray-300 flex-shrink-0">
+                            <div>
+                                <h3 class="font-bold text-black text-[15px] mb-1">Jagdish Chand Bansal</h3>
+                                <p class="text-[14px] text-gray-800 mb-1">Dean (R&D)</p>
+                                <p class="text-[14px] text-gray-800 mb-1">South Asian University, Delhi</p>
+                                <p class="text-[14px] text-gray-800">E-mail: dean.rnd(at)sau.int</p>
+                            </div>
+                        </div>
+                        <hr class="border-t border-dashed border-gray-400 mb-6">
+                        <h3 class="font-bold text-center text-black text-[16px] mb-4">About Research & Development</h3>
+                        <p class="text-[14px] text-black leading-relaxed text-justify">
+                            The South Asian University has established a "Research and Development (R&D) Cell" during 2023 to support the faculty members for the smooth operation of Sponsored Research and Consultancy Projects and also to facilitate other research and development activities in South Asian University at Maidan Garhi Campus, New Delhi. The basic role of the R&D is to embrace a central role towards enhancing and promoting the R&D profile of the University.
+                        </p>
+                    </div>
+
+                    <div id="dynamic-content" class="hidden">
+                        <!-- Content loaded dynamically from the Javascript controller -->
+                    </div>
+
+                    <hr class="border-t-2 border-[#003377] my-12">
+
+                    <!-- FACTS Section (Image b2204b & Patent obtained counts) -->
+                    <div class="mb-12">
+                        <h3 class="text-center font-bold text-[#003377] text-lg uppercase tracking-widest mb-6">FACTS</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div onclick="navigateToFullPage('Publications')" class="bg-[#f4f6f9] p-6 text-center cursor-pointer border-t-[4px] border-[#003377] hover:bg-[#e8edf5] transition-colors shadow-sm group">
+                                <h4 class="text-2xl font-bold text-[#003377]">7577</h4>
+                                <p class="text-sm font-medium text-gray-800 mt-1">Publications</p>
+                            </div>
+                            <div onclick="navigateToFullPage('Projects')" class="bg-[#f4f6f9] p-6 text-center cursor-pointer border-t-[4px] border-[#003377] hover:bg-[#e8edf5] transition-colors shadow-sm group">
+                                <h4 class="text-2xl font-bold text-[#003377]">849</h4>
+                                <p class="text-sm font-medium text-gray-800 mt-1">Projects</p>
+                            </div>
+                            <div onclick="navigateToFullPage('Consultancies')" class="bg-[#f4f6f9] p-6 text-center cursor-pointer border-t-[4px] border-[#003377] hover:bg-[#e8edf5] transition-colors shadow-sm group">
+                                <h4 class="text-2xl font-bold text-[#003377]">469</h4>
+                                <p class="text-sm font-medium text-gray-800 mt-1">Consultancies</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Browse Department Section (Refactored for Center Column) -->
+                    <div class="mb-12">
+                        <h3 class="text-xl font-bold text-black mb-4 uppercase border-b border-gray-300 pb-2">Browse Faculty & Researchers</h3>
+                        
+                        <!-- Horizontal Department Tabs -->
+                        <div class="flex flex-wrap border-b-2 border-[#003377] bg-gray-50 mb-4" id="dept-tabs">
+                            <button onclick="loadFaculty('cs', this)" class="dept-btn flex-1 text-center px-2 py-3 text-sm font-bold text-[#003377] hover:bg-[#e8edf5] border-r border-white transition-colors bg-[#003377] text-white">Computer Science</button>
+                            <button onclick="loadFaculty('ls', this)" class="dept-btn flex-1 text-center px-2 py-3 text-sm font-bold text-[#003377] hover:bg-[#e8edf5] border-r border-white transition-colors">Life Sciences</button>
+                            <button onclick="loadFaculty('math', this)" class="dept-btn flex-1 text-center px-2 py-3 text-sm font-bold text-[#003377] hover:bg-[#e8edf5] border-r border-white transition-colors">Mathematics</button>
+                            <button onclick="loadFaculty('soc', this)" class="dept-btn flex-1 text-center px-2 py-3 text-sm font-bold text-[#003377] hover:bg-[#e8edf5] transition-colors">Sociology</button>
+                        </div>
+                        
+                        <div id="faculty-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Faculty cards injected dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Research Publications & Funding Section -->
+                    <div class="mb-12">
+                        <h3 class="text-xl font-bold text-black mb-4 uppercase border-b border-gray-300 pb-2">Research Publications</h3>
+                        
+                        <div class="flex border-b border-[#003377] mb-4">
+                            <button id="btn-phd" onclick="switchTab('phd')" class="tab-btn px-4 py-2 font-bold text-sm bg-[#003377] text-white">Ph.D. Research</button>
+                            <button id="btn-pg" onclick="switchTab('pg')" class="tab-btn px-4 py-2 font-bold text-sm bg-gray-100 text-[#003377] hover:bg-gray-200">Post-Graduate</button>
+                            <button id="btn-ug" onclick="switchTab('ug')" class="tab-btn px-4 py-2 font-bold text-sm bg-gray-100 text-[#003377] hover:bg-gray-200">Undergraduate</button>
+                        </div>
+
+                        <!-- Tab Contents -->
+                        <div id="content-phd" class="tab-content block space-y-3">
+                            <div class="border border-gray-300 bg-white p-4 border-l-[4px] border-l-[#003377]">
+                                <p class="text-xs font-bold text-gray-500 uppercase mb-1">Computer Science • Ph.D.</p>
+                                <h4 class="text-md font-bold text-black leading-tight mb-1">Optimization algorithms for distributed swarm intelligence in IoT networks</h4>
+                                <p class="text-sm text-gray-700 mb-3">Authors: Sharma, A., & Bansal, J. C. | Journal of Computational Science</p>
+                                <div class="flex gap-2">
+                                    <a href="#" class="text-xs font-bold text-white bg-[#003377] px-3 py-1.5 hover:bg-[#002255]">Read Online</a>
+                                    <a href="#" class="text-xs font-bold text-[#003377] border border-[#003377] px-3 py-1.5 hover:bg-[#f4f6f9]"><i class="fas fa-file-pdf mr-1"></i> PDF</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="content-pg" class="tab-content hidden space-y-3">
+                            <div class="border border-gray-300 bg-white p-4 border-l-[4px] border-l-[#003377]">
+                                <p class="text-xs font-bold text-gray-500 uppercase mb-1">Sociology • Post-Graduate</p>
+                                <h4 class="text-md font-bold text-black leading-tight mb-1">Urban Migration Patterns in Post-Pandemic South Asia</h4>
+                                <p class="text-sm text-gray-700 mb-3">Authors: Rahman, S. | SAU Social Sciences Review</p>
+                                <div class="flex gap-2">
+                                    <a href="#" class="text-xs font-bold text-white bg-[#003377] px-3 py-1.5 hover:bg-[#002255]">Read Online</a>
+                                    <a href="#" class="text-xs font-bold text-[#003377] border border-[#003377] px-3 py-1.5 hover:bg-[#f4f6f9]"><i class="fas fa-file-pdf mr-1"></i> PDF</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="content-ug" class="tab-content hidden space-y-3">
+                            <div class="border border-gray-300 bg-white p-4 border-l-[4px] border-l-[#003377]">
+                                <p class="text-xs font-bold text-gray-500 uppercase mb-1">Life Sciences • Undergraduate</p>
+                                <h4 class="text-md font-bold text-black leading-tight mb-1">Analysis of Local Flora Antibacterial Properties</h4>
+                                <p class="text-sm text-gray-700 mb-3">Authors: Patel, V. | Undergraduate Showcase</p>
+                                <div class="flex gap-2">
+                                    <a href="#" class="text-xs font-bold text-white bg-[#003377] px-3 py-1.5 hover:bg-[#002255]">Read Online</a>
+                                    <a href="#" class="text-xs font-bold text-[#003377] border border-[#003377] px-3 py-1.5 hover:bg-[#f4f6f9]"><i class="fas fa-file-pdf mr-1"></i> PDF</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Core Research Facilities -->
+                    <div class="mb-12">
+                        <h3 class="text-xl font-bold text-black mb-4 uppercase border-b border-gray-300 pb-2">Core Research Facilities</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="border border-gray-300 bg-white shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=400&h=180&q=80" alt="Central Instrumentation" class="w-full h-32 object-cover border-b border-gray-300">
+                                <div class="p-4">
+                                    <h4 class="font-bold text-black text-md mb-1">Central Instrumentation</h4>
+                                    <p class="text-sm text-gray-700 line-clamp-2">Analytical instruments supporting life sciences and biotechnology.</p>
+                                </div>
+                            </div>
+                            <div class="border border-gray-300 bg-white shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&h=180&q=80" alt="High Performance Computing" class="w-full h-32 object-cover border-b border-gray-300">
+                                <div class="p-4">
+                                    <h4 class="font-bold text-black text-md mb-1">High-Performance Computing</h4>
+                                    <p class="text-sm text-gray-700 line-clamp-2">Supercomputing cluster for data science and physics simulations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Latest Research News -->
+                    <div class="mb-12">
+                        <div class="flex justify-between items-end mb-4 border-b border-gray-300 pb-2">
+                            <h3 class="text-xl font-bold text-black uppercase">Latest Research News</h3>
+                            <a href="#" class="text-xs font-bold text-[#0055A5] hover:underline">View All &rarr;</a>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="border border-gray-300 bg-white flex flex-col cursor-pointer shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=300&h=150&q=80" alt="News Image" class="w-full h-28 object-cover border-b border-gray-300">
+                                <div class="p-4">
+                                    <p class="text-[11px] font-bold text-gray-500 uppercase mb-1">May 20, 2026</p>
+                                    <h4 class="font-bold text-black text-sm mb-1 leading-tight hover:underline hover:text-[#0055A5]">SAU Researchers discover new algorithm for secure IoT Networks</h4>
+                                </div>
+                            </div>
+                            <div class="border border-gray-300 bg-white flex flex-col cursor-pointer shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=300&h=150&q=80" alt="News Image" class="w-full h-28 object-cover border-b border-gray-300">
+                                <div class="p-4">
+                                    <p class="text-[11px] font-bold text-gray-500 uppercase mb-1">May 15, 2026</p>
+                                    <h4 class="font-bold text-black text-sm mb-1 leading-tight hover:underline hover:text-[#0055A5]">Department of Sociology receives major grant for Migration Study</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Conference Posters -->
+                    <div class="mb-12">
+                        <h3 class="text-xl font-bold text-black mb-4 uppercase border-b border-gray-300 pb-2">Conference Posters & Presentations</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="border border-gray-300 bg-white flex flex-col shadow-sm">
+                                <div class="bg-gray-100 p-3 border-b border-gray-300 flex justify-center items-center h-32 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=200&h=250&q=80" alt="Poster 1" class="w-full h-full object-cover border border-gray-300">
+                                </div>
+                                <div class="p-4 flex-1 flex flex-col justify-between">
+                                    <div>
+                                        <h4 class="font-bold text-black text-sm mb-1">Molecular Biomarkers in Stress Resistance</h4>
+                                        <p class="text-[11px] font-bold text-[#0055A5] uppercase mb-3">Global BioScience Summit 2025</p>
+                                    </div>
+                                    <a href="#" class="text-xs font-bold bg-white text-[#003377] border border-[#003377] px-2 py-1.5 text-center hover:bg-[#f4f6f9]"><i class="fas fa-file-pdf mr-1"></i> Download Poster</a>
+                                </div>
+                            </div>
+                            
+                            <div class="border border-gray-300 bg-white flex flex-col shadow-sm">
+                                <div class="bg-gray-100 p-3 border-b border-gray-300 flex justify-center items-center h-32 overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=200&h=250&q=80" alt="Poster 2" class="w-full h-full object-cover border border-gray-300">
+                                </div>
+                                <div class="p-4 flex-1 flex flex-col justify-between">
+                                    <div>
+                                        <h4 class="font-bold text-black text-sm mb-1">Deep Learning for Low-Power Devices</h4>
+                                        <p class="text-[11px] font-bold text-[#0055A5] uppercase mb-3">IEEE IoT Conference 2026</p>
+                                    </div>
+                                    <a href="#" class="text-xs font-bold bg-white text-[#003377] border border-[#003377] px-2 py-1.5 text-center hover:bg-[#f4f6f9]"><i class="fas fa-file-pdf mr-1"></i> Download Poster</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SAARC Partnerships -->
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-black mb-4 uppercase border-b border-gray-300 pb-2">SAARC & Global Partnerships</h3>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                            <div class="border border-gray-300 p-3 text-center bg-white hover:bg-[#f4f6f9] transition-colors cursor-pointer shadow-sm">
+                                <p class="font-bold text-xs text-[#003377]">University of Dhaka</p>
+                                <p class="text-[10px] font-bold text-gray-500 uppercase mt-1">Bangladesh</p>
+                            </div>
+                            <div class="border border-gray-300 p-3 text-center bg-white hover:bg-[#f4f6f9] transition-colors cursor-pointer shadow-sm">
+                                <p class="font-bold text-xs text-[#003377]">Tribhuvan University</p>
+                                <p class="text-[10px] font-bold text-gray-500 uppercase mt-1">Nepal</p>
+                            </div>
+                            <div class="border border-gray-300 p-3 text-center bg-white hover:bg-[#f4f6f9] transition-colors cursor-pointer shadow-sm">
+                                <p class="font-bold text-xs text-[#003377]">University of Colombo</p>
+                                <p class="text-[10px] font-bold text-gray-500 uppercase mt-1">Sri Lanka</p>
+                            </div>
+                            <div class="border border-gray-300 p-3 text-center bg-white hover:bg-[#f4f6f9] transition-colors cursor-pointer shadow-sm">
+                                <p class="font-bold text-xs text-[#003377]">Kabul University</p>
+                                <p class="text-[10px] font-bold text-gray-500 uppercase mt-1">Afghanistan</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <!-- Right Sidebar (MATCHING THE ORIGINAL WEBSITE SECOND IMAGE WITH PRECISION BULLETS) -->
+                <div class="lg:w-[22%] border-l border-dotted border-gray-400 pl-4 hidden lg:block">
+                    
+                    <h4 class="font-bold text-black mb-3 text-[17px]">Latest News</h4>
+                    <ul class="list-none text-[#0055A5] text-[15px] font-medium mb-8">
+                        <li class="flex items-center mb-2"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" onclick="showCenterContent('MoUs / Agreements'); return false;" class="hover:underline">MOU</a></li>
+                        <li class="flex items-center mb-2"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" onclick="showCenterContent('Events'); return false;" class="hover:underline">Events</a></li>
+                        <li class="flex items-center"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline">Circular</a></li>
+                    </ul>
+
+                    <h4 class="font-bold text-black mb-3 text-[17px]">Funding Opportunities</h4>
+                    <ul class="list-none text-[#0055A5] text-[15px] font-medium mb-8">
+                        <li class="flex items-center"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" onclick="showCenterContent('Call for Proposals'); return false;" class="hover:underline font-bold">Call for proposals</a></li>
+                    </ul>
+
+                    <h4 class="font-bold text-black mb-3 text-[17px]">Information for Faculty</h4>
+                    <ul class="list-none text-[#0055A5] text-[15px] font-medium">
+                        <li class="flex items-center mb-2"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline">RRG</a></li>
+                        <li class="flex items-center mb-2"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline">Overhead Guidlines</a></li>
+                        <li class="flex items-start"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline leading-snug">Project Recruitment<br><span class="ml-1 text-[15px]">Norms</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div> 
+    </div>
+
+    <!-- Full-Screen Details View Pages (Switched dynamically via route helpers) -->
+    <main id="full-details-page" class="w-full max-w-[1300px] mx-auto px-4 py-8 hidden min-h-screen">
+        <div class="bg-white border border-gray-200 p-8 shadow-sm">
+            <button onclick="navigateBackToDashboard()" class="mb-6 inline-flex items-center text-sm font-bold text-white bg-[#003377] px-4 py-2 hover:bg-[#002255]">
+                <i class="fas fa-arrow-left mr-2"></i> Back to R&D Dashboard
+            </button>
+            <h1 id="full-details-title" class="text-3xl font-bold text-black uppercase mb-2 border-b-2 border-[#003377] pb-2 inline-block">Category</h1>
+            <p class="text-gray-700 mt-4 mb-8 font-medium">Comprehensive academic records and directories.</p>
+            <div id="full-details-content" class="space-y-4"></div>
+        </div>
+    </main>
+
+    <!-- Detailed Individual Faculty Page -->
+    <main id="faculty-profile-page" class="w-full max-w-[1300px] mx-auto px-4 py-8 hidden min-h-screen">
+        <div class="bg-white border border-gray-200 p-8 shadow-sm">
+            <button onclick="closeFacultyPage()" class="mb-6 inline-flex items-center text-sm font-bold text-white bg-[#003377] px-4 py-2 hover:bg-[#002255]">
+                <i class="fas fa-arrow-left mr-2"></i> Back to R&D Dashboard
+            </button>
+            <div id="faculty-page-content"></div>
+        </div>
+    </main>
+
+    <!-- Brand-Compliant Dark Footer (EXACT REPLICATION OF SCREENSHOT image_1bc408.png) -->
+    <footer class="bg-[#0b0c15] w-full mt-12 font-sans border-t-[4px] border-[#003377]">
+        <!-- Top Footer Bar: Socials & Back to Top -->
+        <div class="border-b border-gray-700/50">
+            <div class="max-w-[1500px] mx-auto px-4 md:px-12 py-4 flex justify-between items-center">
+                <div class="flex gap-5 text-white text-lg">
+                    <a href="#" class="hover:text-gray-300 transition-colors"><i class="fab fa-facebook-square"></i></a>
+                    <a href="#" class="hover:text-gray-300 transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-gray-300 transition-colors"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="hover:text-gray-300 transition-colors"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="text-white text-sm font-bold tracking-[0.2em] flex items-center gap-2 hover:text-gray-300 transition-colors">
+                    <i class="fas fa-arrow-up text-xs"></i> BACK TO TOP
+                </a>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="max-w-[1500px] mx-auto px-4 md:px-12 py-14 flex flex-col md:flex-row gap-12 md:gap-4 justify-between">
+            
+            <!-- Logo & Contact -->
+            <div class="md:w-[30%]">
+                <div class="mb-8 flex flex-col items-start">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/4/4b/South_Asian_University_logo.png" alt="SAU Logo White" class="w-16 h-16 object-contain mb-3" style="filter: brightness(0) invert(1);">
+                    <div class="text-white text-center">
+                        <h2 class="text-[28px] tracking-widest leading-none mb-1 font-serif">SAU</h2>
+                        <p class="text-[10px] tracking-widest uppercase font-sans">South Asian<br>University</p>
+                    </div>
+                </div>
+                
+                <div class="text-gray-300 text-sm space-y-4">
+                    <p class="flex items-start tracking-wide leading-relaxed">
+                        <i class="fas fa-map-marker-alt mt-1 mr-3 text-white w-4"></i> 
+                        GAUSHALA ROAD, MAIDAN GARHI,<br>NEW DELHI 110068
+                    </p>
+                    <p class="flex items-center tracking-wide">
+                        <i class="fas fa-phone-alt mr-3 text-white w-4"></i> 
+                        +91 (11) 35656500
+                    </p>
+                </div>
+            </div>
+
+            <!-- Studying -->
+            <div class="md:w-[22%]">
+                <h4 class="text-white text-sm tracking-[0.15em] mb-8 font-medium">STUDYING@SAU</h4>
+                <ul class="space-y-4 text-[13px] text-gray-300 tracking-wide">
+                    <li><a href="#" class="hover:text-white transition-colors">SAU Degree</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">South Asia Introduction</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Proctorial Committee</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Alumni Association</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Training & Placement Cell</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Vidyalaxmi Portal</a></li>
+                </ul>
+            </div>
+
+            <!-- Living -->
+            <div class="md:w-[22%]">
+                <h4 class="text-white text-sm tracking-[0.15em] mb-8 font-medium">LIVING@SAU</h4>
+                <ul class="space-y-4 text-[13px] text-gray-300 tracking-wide">
+                    <li><a href="#" class="hover:text-white transition-colors">Hostels</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Support Contacts</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Foreign Students Registration</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Anti-Sexual Harassment Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Grievance Redressal</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Privacy & Terms</a></li>
+                </ul>
+            </div>
+
+            <!-- Career -->
+            <div class="md:w-[22%]">
+                <h4 class="text-white text-sm tracking-[0.15em] mb-8 font-medium">CAREER</h4>
+                <ul class="space-y-4 text-[13px] text-gray-300 tracking-wide">
+                    <li><a href="#" class="hover:text-white transition-colors">Job Announcements</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Research Positions</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright Line -->
+        <div class="max-w-[1500px] mx-auto px-4 md:px-12">
+            <div class="border-t border-gray-700/50 py-6">
+                <p class="text-gray-400 text-xs tracking-wide">© 2026 All rights reserved by South Asian University.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data Store
+        const facultyFullData = [
+            { id: 'f1', dept: 'cs', name: 'Dr. Jagdish Chand Bansal', title: 'Professor & Dean R&D', research: 'Swarm Intelligence', email: 'jcbansal@sau.int', phone: '+91-11-24122510', education: 'Ph.D., IIT Roorkee', bio: 'Dr. Bansal is a prominent researcher in the field of Nature Inspired Optimization Techniques.', publications: ['Swarm Intelligence in Data Science (Springer, 2023)', 'Optimization Algorithms (IEEE, 2022)'] },
+            { id: 'f2', dept: 'cs', name: 'Dr. Pranab K. Muhuri', title: 'Professor', research: 'Fuzzy Logic, AI', email: 'pranab@sau.int', phone: '+91-11-24122511', education: 'Ph.D.', bio: 'Expert in applied artificial intelligence and fuzzy systems.', publications: ['Advanced Fuzzy Systems (2021)'] },
+            { id: 'f3', dept: 'ls', name: 'Dr. Ravi Kumar', title: 'Associate Professor', research: 'Molecular Biology', email: 'ravi@sau.int', phone: '+91-11-24122512', education: 'Ph.D., JNU', bio: 'Focuses on cellular responses to environmental stress.', publications: ['Cellular Adapation mechanisms (2023)'] },
+            { id: 'f4', dept: 'math', name: 'Dr. Navneet Goyal', title: 'Assistant Professor', research: 'Algebraic Geometry', email: 'navneet@sau.int', phone: '+91-11-24122513', education: 'Ph.D.', bio: 'Researching complex algebraic structures.', publications: ['Geometry of Curves (2022)'] }
+        ];
+
+        const facultyData = {
+            'cs': ['f1', 'f2'],
+            'ls': ['f3'],
+            'math': ['f4'],
+            'soc': []
+        };
+
+        // Complete database of MoUs from screenshot
+        const mouList = [
+            { sNo: 1, name: "Dhaka University", country: "Bangladesh", date: "10.04.2015" },
+            { sNo: 2, name: "American Institute of Indian Studies", country: "India", date: "20.05.2015" },
+            { sNo: 3, name: "Royal University of Bhutan", country: "Bhutan", date: "23.06.2015" },
+            { sNo: 4, name: "Tribhuvan University", country: "Nepal", date: "21.07.2015" },
+            { sNo: 5, name: "COMSATS Institute of Information Technology", country: "Pakistan", date: "05.08.2015" },
+            { sNo: 6, name: "The Maldives National University", country: "Maldives", date: "05.08.2015" },
+            { sNo: 7, name: "University of Colombo", country: "Sri Lanka", date: "09.12.2015" },
+            { sNo: 8, name: "Bangladesh Institute of Development Studies (BIDS)", country: "Bangladesh", date: "22.01.2016" },
+            { sNo: 9, name: "University of Peradeniya", country: "Sri Lanka", date: "09.04.2016" },
+            { sNo: 10, name: "Jamia Millia Islamia, Delhi", country: "India", date: "18.08.2016" },
+            { sNo: 11, name: "SAARC Development Fund (SDF)", country: "Bhutan", date: "30.08.2016" },
+            { sNo: 12, name: "Colorado State University (CSU)", country: "USA", date: "22.09.2016" },
+            { sNo: 13, name: "Jahangirnagar University, Dept. of Computer Science and Engineering", country: "Bangladesh", date: "06.01.2017" },
+            { sNo: 14, name: "Himalayan University Consortium Charter", country: "Nepal", date: "11.01.2017" },
+            { sNo: 15, name: "Jagiellonian University in Krakow", country: "Poland", date: "05.04.2017" },
+            { sNo: 16, name: "Waseda University, Tokyo", country: "Japan", date: "27.07.2017" },
+            { sNo: 17, name: "Hunan Normal University", country: "China", date: "03.12.2018" },
+            { sNo: 18, name: "University of Portsmouth", country: "United Kingdom (UK)", date: "18.03.2019" },
+            { sNo: 19, name: "The Indian Council of World Affairs", country: "India", date: "21.01.2020" },
+            { sNo: 20, name: "Oxfam in Cambodia", country: "Cambodia", date: "24.02.2020" },
+            { sNo: 21, name: "IHE Delft Institute for Water Education", country: "Netherlands", date: "25.01.2024" },
+            { sNo: 22, name: "Netaji Subhas University of Technology (NSUT), Delhi", country: "India", date: "05.04.2024" },
+            { sNo: 23, name: "UiT The Arctic University of Norway", country: "Norway", date: "24.04.2024" },
+            { sNo: 24, name: "Inter University Accelerator Centre", country: "India", date: "04.07.2024" },
+            { sNo: 25, name: "Stockholm Centre for South Asia and Indo-Pacific Affairs (SCSA-IPA)", country: "Sweden", date: "13.10.2024" },
+            { sNo: 26, name: "ITS India Growth Forum", country: "India", date: "23.10.2024" },
+            { sNo: 27, name: "Raoul Wallenberg Institute (RWI)", country: "Sweden", date: "29.10.2024" },
+            { sNo: 28, name: "Council for Strategic and Defense Research", country: "India", date: "21.11.2024" }
+        ];
+
+        // Call for Proposals Data (verbatim S.No 1 to 19 from uploaded reference images)
+        const proposalsList = [
+            { sNo: 1, name: "Department of Atomic Energy", abbrev: "DAE", link: "https://dae.gov.in/" },
+            { sNo: 2, name: "Department of Biotechnology", abbrev: "DBT", link: "https://dbtindia.gov.in/" },
+            { sNo: 3, name: "Innovation in Science Pursuit for Inspired Research", abbrev: "INSPIRE", link: "https://www.online-inspire.gov.in" },
+            { sNo: 4, name: "Department of Science and Technology", abbrev: "DST", link: "https://dst.gov.in/call-for-proposals" },
+            { sNo: 5, name: "Science and Engineering Research Board", abbrev: "SERB", link: "https://serb.gov.in/" },
+            { sNo: 6, name: "International Brain Research Organization", abbrev: "IBRO", link: "https://ibro.org/open-calls/" },
+            { sNo: 7, name: "Council of Scientific & Industrial Research", abbrev: "CSIR", link: "https://www.csir.res.in/" },
+            { sNo: 8, name: "Indian Council for Medical Research", abbrev: "ICMR", link: "https://main.icmr.nic.in/call%20for%20proposals" },
+            { sNo: 9, name: "Department of Health Research", abbrev: "DHR", link: "https://dhrschemes.icmr.org.in/" },
+            { sNo: 10, name: "Defence Research & Development Organization", abbrev: "DRDO", link: "https://www.drdo.gov.in/" },
+            { sNo: 11, name: "Human Frontier Science Program", abbrev: "HFSP", link: "https://www.hfsp.org/funding/hfsp-funding/research-grants" },
+            { sNo: 12, name: "Biotechnology Industry Research Assistance Council", abbrev: "BIRAC", link: "https://birac.nic.in/" },
+            { sNo: 13, name: "German Research Foundation", abbrev: "DFG", link: "https://www.dfg.de/" },
+            { sNo: 14, name: "National Eye Institute-National Institutes of Health", abbrev: "NEI-NIH", link: "https://www.nei.nih.gov/" },
+            { sNo: 15, name: "Association of South East Asian Nations", abbrev: "ASEAN", link: "https://www.aistic.gov.in/" },
+            { sNo: 16, name: "International Centre for Genetic Engineering and Biotechnology", abbrev: "ICGEB", link: "https://www.icgeb.org/ttps://www.jsps.go.jp/" },
+            { sNo: 17, name: "Indo-French Centre for the Promotion of Advanced Research", abbrev: "", link: "https://www.cefipra.org/" },
+            { sNo: 18, name: "Shastri Indo-Canadian Institute", abbrev: "SICI", link: "https://www.shastriinstitute.org/" },
+            { sNo: 19, name: "American Society for Microbiology Indo-US Science & Technology Forum", abbrev: "ASM-IUSSTF", link: "https://iusstf.org/" }
+        ];
+
+        // Rich structured events data (from screenshot images 1 & 2)
+        const eventsList = [
+            {
+                id: 'e1',
+                title: 'Fundamentals of Science Communication and Public Engagement',
+                date: 'April 27th, 2024',
+                time: '10:00 AM to 05:00 PM',
+                venue: 'Rajpur Road, Chhatarpur, SAU Campus, New Delhi',
+                batch: 'UG, PG, Ph.D. (All Batches)',
+                department: 'Office of Research & Development',
+                guests: 'Dr. Siuli Mitra (Consultant, DBT/Wellcome Trust India Alliance), Dr. Poorti Kathpalia (Science Communicator, Founder, Vigyan Vyanjan)',
+                flyerImage: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=500&q=80',
+                description: 'A 2-days intensive hands-on workshop focused on empowering young academic minds to translate deep science into digestible public dialogue. Key focus points include: Ethical Science Communication, Audience Understanding, Multimedia Proficiency, and Strategic Campaigning.',
+                gallery: [
+                    'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=350&h=250&q=80'
+                ]
+            },
+            {
+                id: 'e2',
+                title: 'Indian Women in Stem: Reclaiming Their Place Under The Sun',
+                date: 'March 22nd, 2024',
+                time: '03:00 PM IST',
+                venue: 'Hall ES 311, South Asian University Campus, New Delhi',
+                batch: 'Post-Graduate, Ph.D. Scholars',
+                department: 'Faculties of Life Sciences & Biotechnology (FLSB) & Mathematics',
+                guests: 'Prof. Ranjana Aggarwal (Director, CSIR-National Institute of Science Communication and Policy Research - NIScPR)',
+                flyerImage: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80',
+                description: 'Organized in association with Indraprastha Vigyan Bharati, this prestigious event features a keynote address discussing systematic shifts, historic contributions, and strategic approaches for enabling greater representation of women scientists across premier South Asian Research organizations.',
+                gallery: [
+                    'https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=350&h=250&q=80'
+                ]
+            },
+            {
+                id: 'e3',
+                title: 'Advancing Women in Entrepreneurship & STEM (AWESOME Workshop)',
+                date: 'October 11th - 14th, 2024',
+                time: '02:00 PM - 04:00 PM',
+                venue: 'Virtual Showcase / Main Conference Hall, SAU Campus',
+                batch: 'Undergraduate, Post-Graduate (All Batches)',
+                department: 'Computer Science, Legal Studies & Economics',
+                guests: 'Dr. Akriti Chahar, Dr. Ponmari Gottipati, Dr. Shuli Mitra, Dr. Malini Naipalapalli, Ms. Rashmi Rajput, Ms. Swarna Srivastava, Ms. Suruchi Singh, Dr. Nidhi Thakur',
+                flyerImage: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=500&q=80',
+                description: 'Funded by the U.S. Department of State, this exclusive mentorship workshop acts as an opportunity showcase for women in engineering and technology, providing crucial networking and tech transfer knowledge.',
+                gallery: [
+                    'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=350&h=250&q=80',
+                    'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=350&h=250&q=80'
+                ]
+            }
+        ];
+
+        // 1. Center Content Router (Handles standard sidebars inline page loading)
+        function showCenterContent(title) {
+            document.getElementById('dean-profile').classList.add('hidden');
+            const dynamicContent = document.getElementById('dynamic-content');
+            dynamicContent.classList.remove('hidden');
+            
+            let html = '';
+            
+            if (title === 'SAU Account Details') {
+                html += `<div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">General Information</h2>
+                        </div>
+                        <div class="text-[14px] text-black leading-loose">
+                            <p class="font-bold mb-4">RTGS Details/Bank Mandate:</p>
+                            
+                            <div class="mb-4">
+                                <p class="font-bold mb-1">South Asian University Current Account:</p>
+                                <p>State Bank of India</p>
+                                <p>Account No.30796569318</p>
+                                <p>IFSC Code: SBIN0001624</p>
+                                <p>Branch Code: 01624</p>
+                                <p>Swift Code SBININBB548</p>
+                                <p>Branch Address: SBI Branch, NIHFW, Munirka, JNU Old Campus, New Mehrauli Road, New Delhi – 110 067</p>
+                            </div>
+                            
+                            <hr class="border-t border-gray-200 my-4">
+                            
+                            <div class="mb-4">
+                                <p class="font-bold mb-1">South Asian University Saving Account:</p>
+                                <p>State Bank of India</p>
+                                <p>Account No.39384984260</p>
+                                <p>IFSC Code: SBIN0001624</p>
+                                <p>Branch Code: 01624</p>
+                                <p>Swift Code SBININBB548</p>
+                                <p>Branch Address: SBI Branch, NIHFW, Munirka, JNU Old Campus, New Mehrauli Road, New Delhi – 110 067</p>
+                            </div>
+
+                            <hr class="border-t border-gray-200 my-4">
+
+                            <div class="mb-4">
+                                <p class="font-bold mb-1">SAU-DST JSPS 320</p>
+                                <p>Bank of Maharashtra</p>
+                                <p>Account No.60424202192</p>
+                                <p>IFSC Code: MAHB0001160</p>
+                                <p>Branch Address: Dholpur House, Shahjahan Road UPSC Delhi, New Delhi – 110 011</p>
+                            </div>
+
+                            <hr class="border-t border-gray-200 my-4">
+
+                            <div>
+                                <p class="font-bold mb-1">SAU BRD Scheme</p>
+                            </div>
+                        </div>`;
+            } else if (title === 'Patents Obtained') {
+                html += `<div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">Patents Obtained</h2>
+                        </div>
+                        <div class="text-[14px] text-black leading-relaxed">
+                            <h3 class="text-center font-semibold text-[16px] text-gray-900 mb-6 mt-2">Patents Obtained by FLSB Faculties</h3>
+                            
+                            <div class="mb-6">
+                                <p class="font-bold text-gray-900 mb-2">Dr. Priti Saxena</p>
+                                <div class="flex items-start gap-2 pl-2">
+                                    <span class="text-[#0055A5] font-bold text-lg leading-none mt-0.5">&bull;</span>
+                                    <p class="text-gray-800 text-[14px]">2018: Method for production of ACYLPHLOROGLUCINOL or Analogues using Microorganism.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <p class="font-bold text-gray-900 mb-2">Prof. Ritu Gaur</p>
+                                <div class="flex items-start gap-2 pl-2">
+                                    <span class="text-[#0055A5] font-bold text-lg leading-none mt-0.5">&bull;</span>
+                                    <p class="text-gray-800 text-[14px]">2022: Meso-Tris-Carboxyphenylpor Phyrin-Fullerene Addusts as Anti-HIV Agents</p>
+                                </div>
+                            </div>
+                        </div>`;
+            } else if (title === 'MoUs / Agreements') {
+                html += `<div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">MoUs / Agreements</h2>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-[14px] text-left border-collapse border border-gray-300">
+                                <thead>
+                                    <tr class="bg-[#2a2d34] text-white">
+                                        <th colspan="4" class="py-2.5 px-4 text-center font-bold text-[14px]">List of MoUs between South Asian University & different institutions</th>
+                                    </tr>
+                                    <tr class="bg-[#f2f2f2] text-black font-bold border-b border-gray-300">
+                                        <th class="py-2 px-3 text-center border-r border-gray-300 w-16">S. No.</th>
+                                        <th class="py-2 px-4 border-r border-gray-300">Name of the Organization</th>
+                                        <th class="py-2 px-4 border-r border-gray-300">Country</th>
+                                        <th class="py-2 px-4 text-center">Date of Signing</th>
+                                    </tr>
+                                </thead>
+                                <tbody>`;
+                
+                mouList.forEach((mou, idx) => {
+                    const rowBg = idx % 2 === 0 ? 'bg-white' : 'bg-[#f9f9f9]';
+                    html += `<tr class="${rowBg} border-b border-gray-300 hover:bg-[#f1f5f9] transition-colors">
+                                <td class="py-2.5 px-3 text-center border-r border-gray-300 text-gray-700">${mou.sNo}</td>
+                                <td class="py-2.5 px-4 border-r border-gray-300 font-medium text-gray-900">${mou.name}</td>
+                                <td class="py-2.5 px-4 border-r border-gray-300 text-gray-700">${mou.country}</td>
+                                <td class="py-2.5 px-4 text-center text-gray-700">${mou.date}</td>
+                             </tr>`;
+                });
+
+                html += `       </tbody>
+                            </table>
+                        </div>`;
+            } else if (title === 'Call for Proposals') {
+                html += `<div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">Call for proposals</h2>
+                        </div>
+                        <div class="overflow-x-auto border border-gray-300">
+                            <table class="w-full text-[14px] text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#f2f2f2] text-black font-bold border-b border-gray-300">
+                                        <th class="py-3 px-4 border-r border-gray-300 w-16">S.No.</th>
+                                        <th class="py-3 px-4 border-r border-gray-300">Name</th>
+                                        <th class="py-3 px-4 border-r border-gray-300">Abbreviations</th>
+                                        <th class="py-3 px-4">Link</th>
+                                    </tr>
+                                </thead>
+                                <tbody>`;
+                
+                proposalsList.forEach((prop, idx) => {
+                    const rowBg = idx % 2 === 0 ? 'bg-white' : 'bg-[#f9f9f9]';
+                    html += `<tr class="${rowBg} border-b border-gray-300 hover:bg-gray-50 transition-colors">
+                                <td class="py-3.5 px-4 border-r border-gray-300 text-gray-800 text-center sm:text-left">${prop.sNo}.</td>
+                                <td class="py-3.5 px-4 border-r border-gray-300 font-medium text-gray-900">${prop.name}</td>
+                                <td class="py-3.5 px-4 border-r border-gray-300 text-gray-700 font-semibold">${prop.abbrev || '-'}</td>
+                                <td class="py-3.5 px-4 text-[#0055A5] font-normal break-all">
+                                    <a href="${prop.link}" target="_blank" class="hover:underline text-xs sm:text-sm inline-flex items-center gap-1">
+                                        ${prop.link} <i class="fas fa-external-link-alt text-[10px] text-gray-400"></i>
+                                    </a>
+                                </td>
+                             </tr>`;
+                });
+
+                html += `       </tbody>
+                            </table>
+                        </div>`;
+            } else if (title === 'Events') {
+                // Dynamic Events List matching Screenshot 1 layout perfectly
+                html += `<div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">Events</h2>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mt-6">`;
+                
+                eventsList.forEach(event => {
+                    html += `
+                        <div class="flex flex-col items-center text-center pb-6 border-b border-gray-100 sm:border-0">
+                            <div class="w-full aspect-[4/5] bg-gray-50 border border-gray-300 shadow-sm overflow-hidden mb-4">
+                                <img src="${event.flyerImage}" alt="${event.title}" class="w-full h-full object-cover">
+                            </div>
+                            <h3 class="font-bold text-gray-900 text-[15px] leading-snug px-2 min-h-[44px] flex items-center justify-center">${event.title}</h3>
+                            <p class="text-[14px] text-red-700 font-bold mt-2 mb-3">${event.date}</p>
+                            <a href="#" onclick="showEventDetails('${event.id}'); return false;" class="text-[#0055A5] text-[14px] font-semibold hover:underline">Read More</a>
+                        </div>`;
+                });
+                
+                html += `</div>`;
+            } else {
+                html += `<div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                            <h2 class="text-black font-medium text-[18px]">${title}</h2>
+                        </div>`;
+                
+                if (title === 'Sponsored Research Projects') {
+                    html += `<p class="text-[14px] text-black mb-6 leading-relaxed">South Asian University lays strong emphasis on the sponsored research & collaborative research funded by the national/international agencies.</p>
+                             <ul class="list-none text-[#0055A5] text-[15px] font-medium">`;
+                    for(let year = 2023; year >= 2011; year--) {
+                        html += `<li class="flex items-center mb-2"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline">Sponsored Research Projects undertaken ${year}-${(year+1).toString().slice(2)}</a></li>`;
+                    }
+                    html += `</ul>`;
+                } else {
+                    html += `<p class="text-[14px] text-black mb-6 leading-relaxed">Information regarding ${title.toLowerCase()} at South Asian University.</p>
+                             <ul class="list-none text-[#0055A5] text-[15px] font-medium">
+                                <li class="flex items-center mb-2"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline">View archive for 2023-24</a></li>
+                                <li class="flex items-center"><span class="text-[#0055A5] font-bold text-xl mr-2 leading-none mt-[1px]">&bull;</span> <a href="#" class="hover:underline">View archive for 2022-23</a></li>
+                             </ul>`;
+                }
+            }
+            dynamicContent.innerHTML = html;
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+
+        // 2. Specific Event detail visual render engine (Matches Screenshot 2)
+        function showEventDetails(eventId) {
+            document.getElementById('dean-profile').classList.add('hidden');
+            const dynamicContent = document.getElementById('dynamic-content');
+            dynamicContent.classList.remove('hidden');
+            
+            const event = eventsList.find(e => e.id === eventId);
+            if (!event) return;
+            
+            let html = `
+                <div class="bg-[#d2e2f9] px-4 py-2 mb-6 border-l-[3px] border-[#003377]">
+                    <h2 class="text-black font-medium text-[16px] sm:text-[18px] leading-tight">${event.title}</h2>
+                </div>
+                
+                <div class="flex flex-col items-center mt-6">
+                    <!-- Centered Poster -->
+                    <div class="w-[85%] sm:w-[70%] aspect-[4/5] bg-gray-50 border border-gray-300 shadow-sm overflow-hidden mb-6">
+                        <img src="${event.flyerImage}" alt="${event.title}" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Metadata / Academic Context Block -->
+                    <div class="w-full text-[14px] text-gray-800 space-y-3 bg-gray-50 border border-gray-200 p-5 mb-6 text-left">
+                        <p><strong>Organizing Department:</strong> ${event.department}</p>
+                        <p><strong>Target Batch / Level:</strong> <span class="bg-[#003377] text-white px-2 py-0.5 text-xs font-bold uppercase">${event.batch}</span></p>
+                        <p><strong>Date & Time:</strong> ${event.date} • ${event.time}</p>
+                        <p><strong>Venue:</strong> ${event.venue}</p>
+                        <p><strong>Keynote Speakers / Guest Details:</strong> <span class="font-semibold text-gray-900">${event.guests}</span></p>
+                        <hr class="border-t border-gray-200 my-3">
+                        <p class="leading-relaxed text-justify"><strong>About the Event:</strong> ${event.description}</p>
+                    </div>
+                </div>
+
+                <hr class="border-t border-dashed border-gray-400 my-8">
+
+                <!-- Real Action/Gallery Images (Bottom part of Screenshot 2) -->
+                <div class="mb-6">
+                    <h4 class="font-bold text-gray-900 text-[15px] mb-4 text-center sm:text-left uppercase tracking-wide">Event Presentations & Snapshots</h4>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">`;
+            
+            event.gallery.forEach((pic, idx) => {
+                html += `
+                    <div class="aspect-[4/3] rounded-lg overflow-hidden border border-gray-300 shadow-sm bg-gray-100">
+                        <img src="${pic}" alt="Snapshot ${idx+1}" class="w-full h-full object-cover">
+                    </div>`;
+            });
+
+            html += `
+                    </div>
+                </div>
+                
+                <div class="mt-8 pt-4 border-t border-gray-200 flex justify-between">
+                    <button onclick="showCenterContent('Events')" class="text-xs font-bold bg-[#003377] text-white px-4 py-2 hover:bg-[#002255]">
+                        <i class="fas fa-chevron-left mr-1"></i> Back to Events Grid
+                    </button>
+                    <button onclick="showDeanProfile()" class="text-xs font-bold text-[#003377] border border-[#003377] px-4 py-2 hover:bg-gray-50">
+                        Return to R&D Main
+                    </button>
+                </div>
+            `;
+            
+            dynamicContent.innerHTML = html;
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+
+        // Return to standard profile landing
+        function showDeanProfile() {
+            document.getElementById('dynamic-content').classList.add('hidden');
+            document.getElementById('dean-profile').classList.remove('hidden');
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+
+        // 3. Full-Screen Details Routing System
+        function navigateToFullPage(category) {
+            document.getElementById('main-dashboard').classList.add('hidden');
+            document.getElementById('full-details-page').classList.remove('hidden');
+            document.getElementById('full-details-title').innerText = category;
+            
+            let html = '';
+            const dummyData = [
+                { title: `Record entry for ${category} 001`, source: 'Academic Registry' },
+                { title: `Record entry for ${category} 002`, source: 'Research Office' }
+            ];
+            dummyData.forEach(item => {
+                html += `
+                    <div class="border border-gray-300 p-4 bg-white flex justify-between items-center border-l-[4px] border-l-[#003377]">
+                        <div>
+                            <h3 class="text-md font-bold text-black">${item.title}</h3>
+                            <p class="text-xs text-gray-600">${item.source}</p>
+                        </div>
+                        <button class="bg-[#003377] text-white px-3 py-1.5 text-xs font-bold hover:bg-[#002255]">View Document</button>
+                    </div>`;
+            });
+            document.getElementById('full-details-content').innerHTML = html;
+            window.scrollTo(0, 0);
+        }
+
+        function navigateBackToDashboard() {
+            document.getElementById('full-details-page').classList.add('hidden');
+            document.getElementById('faculty-profile-page').classList.add('hidden');
+            document.getElementById('main-dashboard').classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        // 4. Faculty Browser Logic (Horizontal Tabs)
+        function loadFaculty(deptId, btnElement) {
+            if(btnElement) {
+                document.querySelectorAll('.dept-btn').forEach(btn => {
+                    btn.classList.remove('bg-[#003377]', 'text-white');
+                    btn.classList.add('text-[#003377]');
+                });
+                btnElement.classList.add('bg-[#003377]', 'text-white');
+                btnElement.classList.remove('text-[#003377]');
+            }
+
+            const grid = document.getElementById('faculty-grid');
+            grid.innerHTML = '';
+            
+            const profs = facultyData[deptId];
+            if(profs.length === 0) {
+                grid.innerHTML = '<p class="text-gray-500 italic p-4 border border-gray-200 col-span-full">Directory updating...</p>';
+                return;
+            }
+
+            profs.forEach(profId => {
+                const prof = facultyFullData.find(p => p.id === profId);
+                grid.innerHTML += `
+                    <div class="border border-gray-300 bg-white p-3 hover:border-[#003377] cursor-pointer group shadow-sm flex items-center gap-3" onclick="openFacultyPage('${prof.id}')">
+                        <div class="w-12 h-12 bg-gray-200 border border-gray-300 flex-shrink-0">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-black text-sm group-hover:underline group-hover:text-[#0055A5]">${prof.name}</h4>
+                            <p class="text-[11px] text-gray-700 font-medium">${prof.title}</p>
+                        </div>
+                    </div>`;
+            });
+        }
+
+        // 5. Open Faculty Specific details
+        function openFacultyPage(id) {
+            const prof = facultyFullData.find(p => p.id === id);
+            document.getElementById('main-dashboard').classList.add('hidden');
+            document.getElementById('faculty-profile-page').classList.remove('hidden');
+            window.scrollTo(0, 0);
+            
+            const pubsHtml = prof.publications.map(pub => `<li>${pub}</li>`).join('');
+            document.getElementById('faculty-page-content').innerHTML = `
+                <div class="flex flex-col md:flex-row gap-8 mb-8">
+                    <div class="md:w-1/4">
+                        <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=300&h=300&q=80" alt="${prof.name}" class="w-full h-auto object-cover border border-gray-300">
+                    </div>
+                    <div class="md:w-3/4">
+                        <h1 class="text-3xl font-bold text-black border-b-2 border-[#003377] pb-2 mb-2 inline-block">${prof.name}</h1>
+                        <p class="text-lg text-gray-800 font-medium mb-4">${prof.title}</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-gray-700 border border-gray-300 p-4 bg-gray-50">
+                            <p><strong class="text-black block">Education:</strong> ${prof.education}</p>
+                            <p><strong class="text-black block">Contact Email:</strong> <a href="mailto:${prof.email}" class="text-[#0055A5] hover:underline">${prof.email}</a></p>
+                            <p><strong class="text-black block">Office Phone:</strong> ${prof.phone}</p>
+                            <p><strong class="text-black block">Research Area:</strong> <span class="font-bold text-[#003377]">${prof.research}</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6 border-t border-gray-300 pt-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-black border-b border-gray-300 pb-2 mb-3 uppercase">Biography</h3>
+                        <p class="text-sm text-gray-800 leading-relaxed">${prof.bio}</p>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-black border-b border-gray-300 pb-2 mb-3 uppercase">Selected Publications</h3>
+                        <ul class="list-disc pl-5 text-sm text-gray-800 space-y-1">${pubsHtml}</ul>
+                    </div>
+                </div>`;
+        }
+
+        function closeFacultyPage() {
+            navigateBackToDashboard();
+        }
+
+        // 6. Tabs Controller for Academic Publications
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-[#003377]', 'text-white');
+                btn.classList.add('bg-gray-100', 'text-[#003377]');
+            });
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.classList.remove('bg-gray-100', 'text-[#003377]');
+            activeBtn.classList.add('bg-[#003377]', 'text-white');
+        }
+
+        // 7. System Initialization
+        window.onload = function() {
+            // Trigger Computer Science as the starting faculty browser category
+            const csBtn = document.querySelector('.dept-btn');
+            loadFaculty('cs', csBtn);
+            switchTab('phd');
+        };
+    </script>
+</body>
+</html>
